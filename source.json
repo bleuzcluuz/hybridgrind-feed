@@ -11,21 +11,21 @@
       "localizedDescription": "GR!ND client for iOS with OpenGrind network core.",
       "iconURL": "https://raw.githubusercontent.com/bleuzcluuz/hybridgrind-feed/main/icon.png",
       "tintColor": "#f5a623",
-      "version": "0.5.8",
-      "buildVersion": "0.5.8",
+      "version": "0.5.9",
+      "buildVersion": "0.5.9",
       "versionDate": "2026-12-01",
-      "versionDescription": "Automated build 0.5.8 (5bf2d40336c4897de4e3dbed573814ec9d2a9387)",
+      "versionDescription": "Automated build 0.5.9 (4e11cefd6a8e217fa59c8f87cc2a83fe5d3a41a0)",
       "downloadURL": "https://github.com/bleuzcluuz/hybridgrind-feed/releases/download/latest/HybridGrind-unsigned.ipa",
-      "size": 14801690,
+      "size": 14801679,
       "minOSVersion": "14.0",
       "versions": [
         {
-          "version": "0.5.8",
-          "buildVersion": "0.5.8",
+          "version": "0.5.9",
+          "buildVersion": "0.5.9",
           "date": "2026-12-01",
-          "localizedDescription": "Automated build 0.5.8 (5bf2d40336c4897de4e3dbed573814ec9d2a9387)",
+          "localizedDescription": "Automated build 0.5.9 (4e11cefd6a8e217fa59c8f87cc2a83fe5d3a41a0)",
           "downloadURL": "https://github.com/bleuzcluuz/hybridgrind-feed/releases/download/latest/HybridGrind-unsigned.ipa",
-          "size": 14801690,
+          "size": 14801679,
           "minOSVersion": "14.0"
         }
       ]
