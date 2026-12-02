@@ -13,19 +13,19 @@
       "tintColor": "#f5a623",
       "version": "0.5.11",
       "buildVersion": "0.5.11",
-      "versionDate": "2026-12-01",
-      "versionDescription": "Automated build 0.5.11 (4a68b26582c6c2ae942279eb8187655cbbd445da)",
+      "versionDate": "2026-12-02",
+      "versionDescription": "Automated build 0.5.11 (f5110ef4625abe83518c407d164b421e9ccfaa3c)",
       "downloadURL": "https://github.com/bleuzcluuz/hybridgrind-feed/releases/download/latest/HybridGrind-unsigned.ipa",
-      "size": 14802295,
+      "size": 14802293,
       "minOSVersion": "14.0",
       "versions": [
         {
           "version": "0.5.11",
           "buildVersion": "0.5.11",
-          "date": "2026-12-01",
-          "localizedDescription": "Automated build 0.5.11 (4a68b26582c6c2ae942279eb8187655cbbd445da)",
+          "date": "2026-12-02",
+          "localizedDescription": "Automated build 0.5.11 (f5110ef4625abe83518c407d164b421e9ccfaa3c)",
           "downloadURL": "https://github.com/bleuzcluuz/hybridgrind-feed/releases/download/latest/HybridGrind-unsigned.ipa",
-          "size": 14802295,
+          "size": 14802293,
           "minOSVersion": "14.0"
         }
       ]
